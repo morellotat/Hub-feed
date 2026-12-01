@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "source": "https://www.onlyoffice.com/blog",
+  "fetchedAt": "2026-12-01T09:15:13.421Z",
+  "posts": [
+    {
+      "id": "cG9zdDozMjY3MTI=",
+      "title": "Celebrate Black Friday 2026 with ONLYOFFICE: New deals drop every day",
+      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-black-friday-2026/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/26134714/Black-Friday-634x320.png",
+      "publishedAt": "2026-11-27T10:12:21Z",
+      "publishedDate": "2026-11-27",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjY1MjA=",
+      "title": "All connectors update: November 2026",
+      "url": "https://www.onlyoffice.com/blog/2026/11/connectors-update-november-2026/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/26121843/IMG_6390-634x320.png",
+      "publishedAt": "2026-11-26T14:32:03Z",
+      "publishedDate": "2026-11-26",
+      "author": "Dasha",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjYzNjQ=",
+      "title": "Strip hidden metadata before you share a PDF",
+      "url": "https://www.onlyoffice.com/blog/2026/11/strip-hidden-metadata-in-pdf/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/25144909/hidden-634x320.png",
+      "publishedAt": "2026-11-25T15:33:42Z",
+      "publishedDate": "2026-11-25",
+      "author": "Alice",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjYyMjU=",
+      "title": "ONLYOFFICE AI Forms for Nextcloud: A first look at smarter data collection",
+      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-ai-forms-for-nextcloud/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/24150026/ONLYOFFICE-AI-Forms-for-Nextcloud-634x320.png",
+      "publishedAt": "2026-11-24T15:22:33Z",
+      "publishedDate": "2026-11-24",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjU3NjA=",
+      "title": "8 best AI tools for working with documents in 2026",
+      "url": "https://www.onlyoffice.com/blog/2026/11/best-ai-tools-for-working-with-documents/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/20142326/AIIMG_6378-634x320.png",
+      "publishedAt": "2026-11-20T18:02:06Z",
+      "publishedDate": "2026-11-20",
+      "author": "Alice",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjU2NDA=",
+      "title": "How ONLYOFFICE Docs and Moodle streamline the cloud-based review and assessment of student assignments at the Open University of Israel",
+      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-docs-and-moodle-at-the-open-university-of-israel/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/20115240/ONLYOFFICE-Docs-and-Moodle-at-the-Open-University-of-Israel-634x320.png",
+      "publishedAt": "2026-11-20T12:54:09Z",
+      "publishedDate": "2026-11-20",
+      "author": "Sergey",
+      "excerpt": ""
+    }
+  ]
+}
