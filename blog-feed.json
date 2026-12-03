@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-01T09:15:13.421Z",
+  "fetchedAt": "2026-12-03T09:50:50.363Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjY5MzM=",
+      "title": "ONLYOFFICE around the world: November 2026 event recap",
+      "url": "https://www.onlyoffice.com/blog/2026/12/november-2026-event-recap/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/30164538/november-event-recap-634x320.jpg",
+      "publishedAt": "2026-12-03T12:26:52Z",
+      "publishedDate": "2026-12-03",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjY3MTI=",
       "title": "Celebrate Black Friday 2026 with ONLYOFFICE: New deals drop every day",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-11-20T18:02:06Z",
       "publishedDate": "2026-11-20",
       "author": "Alice",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjU2NDA=",
-      "title": "How ONLYOFFICE Docs and Moodle streamline the cloud-based review and assessment of student assignments at the Open University of Israel",
-      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-docs-and-moodle-at-the-open-university-of-israel/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/20115240/ONLYOFFICE-Docs-and-Moodle-at-the-Open-University-of-Israel-634x320.png",
-      "publishedAt": "2026-11-20T12:54:09Z",
-      "publishedDate": "2026-11-20",
-      "author": "Sergey",
       "excerpt": ""
     }
   ]
