@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-03T09:50:50.363Z",
+  "fetchedAt": "2026-12-04T07:04:34.143Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjcwODQ=",
+      "title": "How The Many – Saskatchewan uses ONLYOFFICE Docs and Apps to coordinate volunteer work",
+      "url": "https://www.onlyoffice.com/blog/2026/12/the-many-saskatchewan-uses-onlyoffice-docs-and-apps/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/03170441/The-many-SK-case-634x320.png",
+      "publishedAt": "2026-12-03T17:08:20Z",
+      "publishedDate": "2026-12-03",
+      "author": "Dasha",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjY5MzM=",
       "title": "ONLYOFFICE around the world: November 2026 event recap",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-11-24T15:22:33Z",
       "publishedDate": "2026-11-24",
       "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjU3NjA=",
-      "title": "8 best AI tools for working with documents in 2026",
-      "url": "https://www.onlyoffice.com/blog/2026/11/best-ai-tools-for-working-with-documents/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/20142326/AIIMG_6378-634x320.png",
-      "publishedAt": "2026-11-20T18:02:06Z",
-      "publishedDate": "2026-11-20",
-      "author": "Alice",
       "excerpt": ""
     }
   ]
