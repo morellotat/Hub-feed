@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-04T07:04:34.143Z",
+  "fetchedAt": "2026-12-04T16:39:36.953Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjczNTU=",
+      "title": "Turn a slide deck into a video without leaving your editor",
+      "url": "https://www.onlyoffice.com/blog/2026/12/slide-deck-into-video/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/04130300/Turn-a-slide-deck-into-a-video-634x320.png",
+      "publishedAt": "2026-12-04T14:12:13Z",
+      "publishedDate": "2026-12-04",
+      "author": "Dasha",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjcwODQ=",
       "title": "How The Many – Saskatchewan uses ONLYOFFICE Docs and Apps to coordinate volunteer work",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-11-25T15:33:42Z",
       "publishedDate": "2026-11-25",
       "author": "Alice",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjYyMjU=",
-      "title": "ONLYOFFICE AI Forms for Nextcloud: A first look at smarter data collection",
-      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-ai-forms-for-nextcloud/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/24150026/ONLYOFFICE-AI-Forms-for-Nextcloud-634x320.png",
-      "publishedAt": "2026-11-24T15:22:33Z",
-      "publishedDate": "2026-11-24",
-      "author": "Ksenija",
       "excerpt": ""
     }
   ]
