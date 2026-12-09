@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-04T16:39:36.953Z",
+  "fetchedAt": "2026-12-09T00:32:54.625Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjc3NDg=",
+      "title": "How a small German garden club stopped emailing files and started growing together with ONLYOFFICE",
+      "url": "https://www.onlyoffice.com/blog/2026/12/german-garden-club-testimonial/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/08174547/onlyoffice-customer-testimonial-634x320.png",
+      "publishedAt": "2026-12-08T17:53:28Z",
+      "publishedDate": "2026-12-08",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjczNTU=",
       "title": "Turn a slide deck into a video without leaving your editor",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-11-26T14:32:03Z",
       "publishedDate": "2026-11-26",
       "author": "Dasha",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjYzNjQ=",
-      "title": "Strip hidden metadata before you share a PDF",
-      "url": "https://www.onlyoffice.com/blog/2026/11/strip-hidden-metadata-in-pdf/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/25144909/hidden-634x320.png",
-      "publishedAt": "2026-11-25T15:33:42Z",
-      "publishedDate": "2026-11-25",
-      "author": "Alice",
       "excerpt": ""
     }
   ]
