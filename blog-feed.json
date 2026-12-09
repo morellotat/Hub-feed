@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-09T00:32:54.625Z",
+  "fetchedAt": "2026-12-09T14:17:52.766Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjc4NDg=",
+      "title": "New ONLYOFFICE app for Bitbucket Cloud: open and view office files in repositories",
+      "url": "https://www.onlyoffice.com/blog/2026/12/onlyoffice-app-for-bitbucket-cloud-view-files-in-repositories/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/09110428/Bitbucket-cloud-634x320.png",
+      "publishedAt": "2026-12-09T12:39:00Z",
+      "publishedDate": "2026-12-09",
+      "author": "Dasha",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjc3NDg=",
       "title": "How a small German garden club stopped emailing files and started growing together with ONLYOFFICE",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-11-27T10:12:21Z",
       "publishedDate": "2026-11-27",
       "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjY1MjA=",
-      "title": "All connectors update: November 2026",
-      "url": "https://www.onlyoffice.com/blog/2026/11/connectors-update-november-2026/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/26121843/IMG_6390-634x320.png",
-      "publishedAt": "2026-11-26T14:32:03Z",
-      "publishedDate": "2026-11-26",
-      "author": "Dasha",
       "excerpt": ""
     }
   ]
