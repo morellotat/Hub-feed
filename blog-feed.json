@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-09T14:17:52.766Z",
+  "fetchedAt": "2026-12-11T01:08:02.805Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjgxNDI=",
+      "title": "Introducing ONLYOFFICE Agent Skills: Build smarter with AI coding agents",
+      "url": "https://www.onlyoffice.com/blog/2026/12/introducing-onlyoffice-agent-skills/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/10145110/AI-634x320.png",
+      "publishedAt": "2026-12-10T14:53:15Z",
+      "publishedDate": "2026-12-10",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjc4NDg=",
       "title": "New ONLYOFFICE app for Bitbucket Cloud: open and view office files in repositories",
@@ -50,16 +60,6 @@
       "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/30164538/november-event-recap-634x320.jpg",
       "publishedAt": "2026-12-03T12:26:52Z",
       "publishedDate": "2026-12-03",
-      "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjY3MTI=",
-      "title": "Celebrate Black Friday 2026 with ONLYOFFICE: New deals drop every day",
-      "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-black-friday-2026/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/26134714/Black-Friday-634x320.png",
-      "publishedAt": "2026-11-27T10:12:21Z",
-      "publishedDate": "2026-11-27",
       "author": "Ksenija",
       "excerpt": ""
     }
