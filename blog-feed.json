@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-11T01:08:02.805Z",
+  "fetchedAt": "2026-12-16T01:55:28.063Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjg0NzY=",
+      "title": "ONLYOFFICE Docs maintenance update 10.0.5 arrives with 570 bug fixes, including 292 security fixes, and 40+ new interface languages",
+      "url": "https://www.onlyoffice.com/blog/2026/12/onlyoffice-docs-10-0-5/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/15200347/maintenance_update-634x320.png",
+      "publishedAt": "2026-12-15T13:23:27Z",
+      "publishedDate": "2026-12-15",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjgxNDI=",
       "title": "Introducing ONLYOFFICE Agent Skills: Build smarter with AI coding agents",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-12-03T17:08:20Z",
       "publishedDate": "2026-12-03",
       "author": "Dasha",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjY5MzM=",
-      "title": "ONLYOFFICE around the world: November 2026 event recap",
-      "url": "https://www.onlyoffice.com/blog/2026/12/november-2026-event-recap/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/11/30164538/november-event-recap-634x320.jpg",
-      "publishedAt": "2026-12-03T12:26:52Z",
-      "publishedDate": "2026-12-03",
-      "author": "Ksenija",
       "excerpt": ""
     }
   ]
