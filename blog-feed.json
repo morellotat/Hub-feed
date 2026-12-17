@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-16T01:55:28.063Z",
+  "fetchedAt": "2026-12-17T18:49:58.786Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjg5OTE=",
+      "title": "How to check grammar with Refine in ONLYOFFICE Desktop Editors",
+      "url": "https://www.onlyoffice.com/blog/2026/12/refine-in-desktop-editors/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/17171219/How-to-use-Refine-in-ONLYOFFICE-Desktop-Editors-634x320.png",
+      "publishedAt": "2026-12-17T17:48:32Z",
+      "publishedDate": "2026-12-17",
+      "author": "Denis",
+      "excerpt": ""
+    },
+    {
+      "id": "cG9zdDozMjg3NjY=",
+      "title": "Start the year with new skills: Join our free spreadsheet course",
+      "url": "https://www.onlyoffice.com/blog/2026/12/free-spreadsheet-course/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/17165535/Start-the-year-with-new-skills-634x320.png",
+      "publishedAt": "2026-12-17T16:58:09Z",
+      "publishedDate": "2026-12-17",
+      "author": "Dasha",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjg0NzY=",
       "title": "ONLYOFFICE Docs maintenance update 10.0.5 arrives with 570 bug fixes, including 292 security fixes, and 40+ new interface languages",
@@ -41,26 +61,6 @@
       "publishedAt": "2026-12-08T17:53:28Z",
       "publishedDate": "2026-12-08",
       "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjczNTU=",
-      "title": "Turn a slide deck into a video without leaving your editor",
-      "url": "https://www.onlyoffice.com/blog/2026/12/slide-deck-into-video/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/04130300/Turn-a-slide-deck-into-a-video-634x320.png",
-      "publishedAt": "2026-12-04T14:12:13Z",
-      "publishedDate": "2026-12-04",
-      "author": "Dasha",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjcwODQ=",
-      "title": "How The Many – Saskatchewan uses ONLYOFFICE Docs and Apps to coordinate volunteer work",
-      "url": "https://www.onlyoffice.com/blog/2026/12/the-many-saskatchewan-uses-onlyoffice-docs-and-apps/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/03170441/The-many-SK-case-634x320.png",
-      "publishedAt": "2026-12-03T17:08:20Z",
-      "publishedDate": "2026-12-03",
-      "author": "Dasha",
       "excerpt": ""
     }
   ]
