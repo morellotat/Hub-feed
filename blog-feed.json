@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-18T10:27:42.530Z",
+  "fetchedAt": "2026-12-18T17:25:03.149Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjkwNTM=",
+      "title": "7 best document sharing platforms for secure collaboration in 2026",
+      "url": "https://www.onlyoffice.com/blog/2026/12/best-document-sharing-platforms-for-secure-collaboration/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/17205415/share.png",
+      "publishedAt": "2026-12-18T17:30:35Z",
+      "publishedDate": "2026-12-18",
+      "author": "Alice",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjgyODA=",
       "title": "8 best writing editor apps in 2026",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-12-10T14:53:15Z",
       "publishedDate": "2026-12-10",
       "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjc4NDg=",
-      "title": "New ONLYOFFICE app for Bitbucket Cloud: open and view office files in repositories",
-      "url": "https://www.onlyoffice.com/blog/2026/12/onlyoffice-app-for-bitbucket-cloud-view-files-in-repositories/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/09110428/Bitbucket-cloud-634x320.png",
-      "publishedAt": "2026-12-09T12:39:00Z",
-      "publishedDate": "2026-12-09",
-      "author": "Dasha",
       "excerpt": ""
     }
   ]
