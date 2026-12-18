@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-17T18:49:58.786Z",
+  "fetchedAt": "2026-12-18T10:27:42.530Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjgyODA=",
+      "title": "8 best writing editor apps in 2026",
+      "url": "https://www.onlyoffice.com/blog/2026/12/best-writing-editor-apps/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/17201653/writingeditor-634x320.png",
+      "publishedAt": "2026-12-18T10:48:17Z",
+      "publishedDate": "2026-12-18",
+      "author": "Alice",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjg5OTE=",
       "title": "How to check grammar with Refine in ONLYOFFICE Desktop Editors",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-12-09T12:39:00Z",
       "publishedDate": "2026-12-09",
       "author": "Dasha",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjc3NDg=",
-      "title": "How a small German garden club stopped emailing files and started growing together with ONLYOFFICE",
-      "url": "https://www.onlyoffice.com/blog/2026/12/german-garden-club-testimonial/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/08174547/onlyoffice-customer-testimonial-634x320.png",
-      "publishedAt": "2026-12-08T17:53:28Z",
-      "publishedDate": "2026-12-08",
-      "author": "Ksenija",
       "excerpt": ""
     }
   ]
