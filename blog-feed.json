@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-18T17:25:03.149Z",
+  "fetchedAt": "2026-12-22T13:30:53.730Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjk0OTM=",
+      "title": "ONLYOFFICE in 2026: The year’s results in 26 takeaways",
+      "url": "https://www.onlyoffice.com/blog/2026/12/onlyoffice-in-2026/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/22124906/ONLYOFFICE-2026-roundup-634x320.png",
+      "publishedAt": "2026-12-22T14:46:48Z",
+      "publishedDate": "2026-12-22",
+      "author": "Ksenija",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjkwNTM=",
       "title": "7 best document sharing platforms for secure collaboration in 2026",
@@ -50,16 +60,6 @@
       "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/15200347/maintenance_update-634x320.png",
       "publishedAt": "2026-12-15T13:23:27Z",
       "publishedDate": "2026-12-15",
-      "author": "Ksenija",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjgxNDI=",
-      "title": "Introducing ONLYOFFICE Agent Skills: Build smarter with AI coding agents",
-      "url": "https://www.onlyoffice.com/blog/2026/12/introducing-onlyoffice-agent-skills/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/10145110/AI-634x320.png",
-      "publishedAt": "2026-12-10T14:53:15Z",
-      "publishedDate": "2026-12-10",
       "author": "Ksenija",
       "excerpt": ""
     }
