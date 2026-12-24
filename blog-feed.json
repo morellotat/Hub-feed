@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "https://www.onlyoffice.com/blog",
-  "fetchedAt": "2026-12-22T13:30:53.730Z",
+  "fetchedAt": "2026-12-24T13:16:17.980Z",
   "posts": [
+    {
+      "id": "cG9zdDozMjk4Nzc=",
+      "title": "Merry Christmas and Happy New Year from the ONLYOFFICE team!",
+      "url": "https://www.onlyoffice.com/blog/2026/12/merry-christmas-and-happy-new-year-from-the-onlyoffice-team/",
+      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/23175747/Christmas-time-634x320.png",
+      "publishedAt": "2026-12-24T10:42:06Z",
+      "publishedDate": "2026-12-24",
+      "author": "Sergey",
+      "excerpt": ""
+    },
     {
       "id": "cG9zdDozMjk0OTM=",
       "title": "ONLYOFFICE in 2026: The year’s results in 26 takeaways",
@@ -51,16 +61,6 @@
       "publishedAt": "2026-12-17T16:58:09Z",
       "publishedDate": "2026-12-17",
       "author": "Dasha",
-      "excerpt": ""
-    },
-    {
-      "id": "cG9zdDozMjg0NzY=",
-      "title": "ONLYOFFICE Docs maintenance update 10.0.5 arrives with 570 bug fixes, including 292 security fixes, and 40+ new interface languages",
-      "url": "https://www.onlyoffice.com/blog/2026/12/onlyoffice-docs-10-0-5/",
-      "image": "https://static-blog.onlyoffice.com/wp-content/uploads/2026/12/15200347/maintenance_update-634x320.png",
-      "publishedAt": "2026-12-15T13:23:27Z",
-      "publishedDate": "2026-12-15",
-      "author": "Ksenija",
       "excerpt": ""
     }
   ]
